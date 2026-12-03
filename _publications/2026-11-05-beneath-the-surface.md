@@ -111,6 +111,8 @@ scholar:
 
 Xiaobo Wang<sup title="Equal contribution">*</sup>, <u>Zimu Wang</u><sup title="Equal contribution">*</sup>, Siyu Ye<sup title="Equal contribution">*</sup>, Jiaqi Li<sup title="Equal contribution">*</sup>, Min Tang, Jun Bai, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Qi Liu, Zilong Zheng
 
+<sup>*</sup> Equal contribution.
+
 [Publisher record](https://arxiv.org/abs/2611.07624) · [PDF](/publication/beneath-the-surface/arxiv-2611.07624.pdf) · [DOI](https://doi.org/10.48550/arXiv.2611.07624) · [BibTeX](/publication/beneath-the-surface/citation.bib)
 
 First published 2026-11-05. arXiv preprint.
@@ -121,6 +123,7 @@ Agent harness evolution enables recursive self-improvement (RSI) without updatin
 
 ## Citation
 
+{% raw %}
 ```bibtex
 @article{wang2026beneathsurfaceoverlooktalk,
   title         = {{Beneath the Surface: What We Overlook When We Talk About Agent Evolution}},
@@ -134,5 +137,6 @@ Agent harness evolution enables recursive self-improvement (RSI) without updatin
   note          = {Preprint}
 }
 ```
+{% endraw %}
 
 [Code and experiments](https://github.com/simple-agent-lab/RSIHub).

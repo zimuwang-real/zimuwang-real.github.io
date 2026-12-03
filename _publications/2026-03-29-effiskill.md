@@ -84,6 +84,8 @@ scholar:
 
 <u>Zimu Wang</u><sup title="Equal contribution">*</sup>, Yuling Shi<sup title="Equal contribution">*</sup>, Mengfan Li, Zijun Liu, Jie M. Zhang, Chengcheng Wan, Xiaodong Gu
 
+<sup>*</sup> Equal contribution.
+
 [Publisher record](https://arxiv.org/abs/2603.27850) · [PDF](/publication/effiskill/arxiv-2603.27850.pdf) · [DOI](https://doi.org/10.48550/arXiv.2603.27850) · [BibTeX](/publication/effiskill/citation.bib)
 
 First published 2026-03-29. Accepted to Findings of EACL 2027.
@@ -96,6 +98,7 @@ Code efficiency is a fundamental aspect of software quality, yet how to use larg
 
 ## Citation
 
+{% raw %}
 ```bibtex
 @article{wang2026automatedcodeefficiencyoptimization,
   title         = {{Automated Code Efficiency Optimization via Agent Skill Mining}},
@@ -109,5 +112,6 @@ Code efficiency is a fundamental aspect of software quality, yet how to use larg
   note          = {Preprint; accepted to Findings of EACL 2027}
 }
 ```
+{% endraw %}
 
 [Code and skills](https://github.com/zimuwang-real/EffiSkill).

@@ -148,6 +148,7 @@ Can AI improve AI? AI agents can now run experiments, modify code and training p
 
 ## Citation
 
+{% raw %}
 ```bibtex
 @article{wu2026ai4aisurvey,
   title         = {{AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems}},
@@ -159,5 +160,6 @@ Can AI improve AI? AI agents can now run experiments, modify code and training p
   note          = {Preprint}
 }
 ```
+{% endraw %}
 
 [Project page](https://simpleagentlab.com/ai4ai/).
